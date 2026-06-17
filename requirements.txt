@@ -1,0 +1,6 @@
+wfdb
+pytest
+numpy
+matplotlib
+scipy
+scikit-learn
